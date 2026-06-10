@@ -1,0 +1,78 @@
+.login-page {
+  min-height: calc(100vh - 90px);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: min(440px, 100%);
+  background: rgba(24, 22, 20, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.login-logo {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+}
+
+.login-card h1 {
+  margin: 6px 0;
+}
+
+.login-card p {
+  margin: 0 0 18px;
+  opacity: 0.8;
+}
+
+.login-form {
+  display: grid;
+  gap: 8px;
+}
+
+.login-form label {
+  font-size: 14px;
+  opacity: 0.92;
+}
+
+.login-form input {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  color: #f0ece4;
+  padding: 11px 12px;
+  margin-bottom: 8px;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #c9a96e;
+}
+
+.login-btn {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.auth-switch {
+  margin-top: 16px;
+  text-align: center;
+  opacity: 0.85;
+}
+
+.auth-switch a {
+  color: #c9a96e;
+}
+
+.form-error {
+  color: #ff8f8f;
+  margin-bottom: 12px;
+}
+
+.form-success {
+  color: #8fd6a0;
+  margin-bottom: 12px;
+}
